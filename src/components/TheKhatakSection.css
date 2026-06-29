@@ -1,0 +1,47 @@
+.khatak-section {
+  padding: 6rem 0;
+  background-color: transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.khatak-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.khatak-desc {
+  font-size: 1.2rem;
+  color: #aaa;
+  margin-top: 1rem;
+}
+
+.khatak-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.khatak-card {
+  padding: 2.5rem 2rem;
+  text-align: center;
+  cursor: default;
+}
+
+.card-icon {
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.khatak-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-family: var(--font-heading);
+}
+
+.khatak-card p {
+  color: #ccc;
+  font-size: 0.95rem;
+}
